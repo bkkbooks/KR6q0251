@@ -1,0 +1,1120 @@
+canonical_identifier: bkk:krp/KR6q0251/X/v1
+canonical_location: https://kanripo.org/bkk/KR6q0251/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 林泉老人評唱投子青和尚頌古空谷集
+  identifiers:
+    krp: KR6q0251
+    cbeta: X67n1303
+    cbeta_old_id: X67n1303
+    authorityid: CA0002073
+    json_key: X1303
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X67/X67n1303.xml
+    old_id: X67n1303
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6q0251_000-X.yaml, hash: 'sha256:5fe55f7207dea91c657cfdbf4faacdbcc47a89206a3ebc1ee7808c58cd2756ad'}
+  - {seq: 1, filename: KR6q0251_001-X.yaml, hash: 'sha256:c299b56b7d196b54a0f2dd8fd48753a6b6d04f6f5e338e6598299ebf5b0ab635'}
+  - {seq: 2, filename: KR6q0251_002-X.yaml, hash: 'sha256:ab269e04ea96334ff64e9fbabd989faad105031c8cbccbb3f8b7feef9fbda739'}
+  - {seq: 3, filename: KR6q0251_003-X.yaml, hash: 'sha256:5546df7342be977a4ca383a03b4cad2bc08cf0fb2ddcaeae6ae9c4e67f6331ef'}
+  - {seq: 4, filename: KR6q0251_004-X.yaml, hash: 'sha256:33ef6c9b6b2dd30e14b1fe13e3876da28546fea3d6094b34b9895a6549db1d99'}
+  - {seq: 5, filename: KR6q0251_005-X.yaml, hash: 'sha256:406f5b3dc067dd8fee0392920ae04b417550a06a83f987dbc37d55442de11b7c'}
+  - {seq: 6, filename: KR6q0251_006-X.yaml, hash: 'sha256:80c08c16b5cb1a7d1fbfab6acf9b28e8ade42a21812c3769613703a267953353'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6q0251_000-X.markers.yaml, hash: 'sha256:657b766f07817624f44a64492a49ba6a3ee69c4acac6e4a3a0cb6ba388798adf'}
+  - {seq: 1, role: markers, filename: assets/KR6q0251_001-X.markers.yaml, hash: 'sha256:29fbad9824ded97f4abb5075dbc3e0024d93362bc40435f7983ff397c3425795'}
+  - {seq: 2, role: markers, filename: assets/KR6q0251_002-X.markers.yaml, hash: 'sha256:8a15ab4c2be763d2429e9732ad4be88cb42477c061c348935a17b63b18cff1c0'}
+  - {seq: 3, role: markers, filename: assets/KR6q0251_003-X.markers.yaml, hash: 'sha256:92ca1fa7ca0ffa48c5b11c7fc4c9cf28bb8c5950ff76598b2f45bfb06f11b076'}
+  - {seq: 4, role: markers, filename: assets/KR6q0251_004-X.markers.yaml, hash: 'sha256:96b6deb5cb030497328711df88993ded321727447c8d0b93c5176cc9d5bbadbe'}
+  - {seq: 5, role: markers, filename: assets/KR6q0251_005-X.markers.yaml, hash: 'sha256:55e87400a9cba06cfacb0f0784341ded700c117b53e7cb7a25c579edf41727a8'}
+  - {seq: 6, role: markers, filename: assets/KR6q0251_006-X.markers.yaml, hash: 'sha256:c003662b900d7b13dfee4d30422b914d165bdbb9f571f475cd78064bb5c3d1e8'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6q0251_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: No. 1303-A 林泉老人評唱投子丹霞頌古總序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6q0251_X_000-mulu-2
+    span:
+    - front
+    - 174
+    - 174
+  label: 空谷集目錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0251_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 13903
+  label: '林泉老人評唱投子青和尚頌古空
+
+    谷集卷一'
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0251_X_001-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 第一則青原堦級
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0251_X_001-mulu-2
+    span:
+    - body
+    - 675
+    - 675
+  label: 第二則非但曹溪
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0251_X_001-mulu-3
+    span:
+    - body
+    - 1443
+    - 1443
+  label: 第三則雲巖遊山
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0251_X_001-mulu-4
+    span:
+    - body
+    - 1965
+    - 1965
+  label: 第四則道吾深深
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0251_X_001-mulu-5
+    span:
+    - body
+    - 2506
+    - 2506
+  label: 第五則巖參藥山
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0251_X_001-mulu-6
+    span:
+    - body
+    - 3540
+    - 3540
+  label: 第六則夾山船子
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0251_X_001-mulu-7
+    span:
+    - body
+    - 4909
+    - 4909
+  label: 第七則我國宴然
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0251_X_001-mulu-8
+    span:
+    - body
+    - 5652
+    - 5652
+  label: 第八則僧問石霜
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0251_X_001-mulu-9
+    span:
+    - body
+    - 6294
+    - 6294
+  label: 第九則洞山祖意
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0251_X_001-mulu-10
+    span:
+    - body
+    - 7155
+    - 7155
+  label: 第十則夾山答佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0251_X_001-mulu-11
+    span:
+    - body
+    - 7776
+    - 7776
+  label: 第十一則萬戶俱開
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0251_X_001-mulu-12
+    span:
+    - body
+    - 8454
+    - 8454
+  label: 第十二則九峰丹青
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0251_X_001-mulu-13
+    span:
+    - body
+    - 9266
+    - 9266
+  label: 第十三則韶山是非
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0251_X_001-mulu-14
+    span:
+    - body
+    - 10061
+    - 10061
+  label: 第十四則梁山祖意
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0251_X_001-mulu-15
+    span:
+    - body
+    - 10727
+    - 10727
+  label: 第十五則龍牙烏龜
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0251_X_001-mulu-16
+    span:
+    - body
+    - 11463
+    - 11463
+  label: 第十六則靈雲桃花
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0251_X_001-mulu-17
+    span:
+    - body
+    - 12194
+    - 12194
+  label: 第十七則國師塔樣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0251_X_001-mulu-18
+    span:
+    - body
+    - 13088
+    - 13088
+  label: 第十八則吸盡西江
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0251_X_002-juan-start
+    span:
+    - body
+    - 0
+    - 10883
+  label: 林泉老人評唱投子青和尚頌古空谷集卷二
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0251_X_002-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 第十九則僧問長沙
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0251_X_002-mulu-2
+    span:
+    - body
+    - 878
+    - 878
+  label: 第二十則雲巖南泉
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0251_X_002-mulu-3
+    span:
+    - body
+    - 1689
+    - 1689
+  label: 第二十一則趙州喫茶
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0251_X_002-mulu-4
+    span:
+    - body
+    - 2398
+    - 2398
+  label: 第二十二則大隨烏龜
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0251_X_002-mulu-5
+    span:
+    - body
+    - 3005
+    - 3005
+  label: 第二十三則南泉斬猫
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0251_X_002-mulu-6
+    span:
+    - body
+    - 4082
+    - 4082
+  label: 第二十四則雲居居山
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0251_X_002-mulu-7
+    span:
+    - body
+    - 4717
+    - 4717
+  label: 第二十五則丹霞燒佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0251_X_002-mulu-8
+    span:
+    - body
+    - 5427
+    - 5427
+  label: 第二十六則鷄棲鳳巢
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0251_X_002-mulu-9
+    span:
+    - body
+    - 6332
+    - 6332
+  label: 第二十七則踈山答佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0251_X_002-mulu-10
+    span:
+    - body
+    - 7106
+    - 7106
+  label: 第二十八則歸根得旨
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0251_X_002-mulu-11
+    span:
+    - body
+    - 7759
+    - 7759
+  label: 第二十九則問夾山境
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0251_X_002-mulu-12
+    span:
+    - body
+    - 8277
+    - 8277
+  label: 第三十則曹山出世
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0251_X_002-mulu-13
+    span:
+    - body
+    - 8913
+    - 8913
+  label: 第三十一則無隱身處
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0251_X_002-mulu-14
+    span:
+    - body
+    - 9434
+    - 9434
+  label: 第三十二則風穴古曲
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0251_X_002-mulu-15
+    span:
+    - body
+    - 10140
+    - 10140
+  label: 第三十三則投子劫火
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0251_X_003-juan-start
+    span:
+    - body
+    - 0
+    - 12701
+  label: 林泉老人評唱投子青和尚頌古空谷集卷三
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0251_X_003-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 第三十四則米胡問悟
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0251_X_003-mulu-2
+    span:
+    - body
+    - 810
+    - 810
+  label: 第三十五則鏡清有言
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0251_X_003-mulu-3
+    span:
+    - body
+    - 1366
+    - 1366
+  label: 第三十六則雲門明教
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0251_X_003-mulu-4
+    span:
+    - body
+    - 2140
+    - 2140
+  label: 第三十七則雲居六戶
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0251_X_003-mulu-5
+    span:
+    - body
+    - 2822
+    - 2822
+  label: 第三十八則風穴黃龍
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0251_X_003-mulu-6
+    span:
+    - body
+    - 3639
+    - 3639
+  label: 第三十九則雪峰南際
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0251_X_003-mulu-7
+    span:
+    - body
+    - 4214
+    - 4214
+  label: 第四十則大士不起
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0251_X_003-mulu-8
+    span:
+    - body
+    - 5402
+    - 5402
+  label: 第四十一則首山親切
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0251_X_003-mulu-9
+    span:
+    - body
+    - 6136
+    - 6136
+  label: 第四十二則雲門胡餅
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0251_X_003-mulu-10
+    span:
+    - body
+    - 6881
+    - 6881
+  label: 第四十三則親傳底事
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0251_X_003-mulu-11
+    span:
+    - body
+    - 7583
+    - 7583
+  label: 第四十四則板齒生毛
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0251_X_003-mulu-12
+    span:
+    - body
+    - 8119
+    - 8119
+  label: 第四十五則問法身寶
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0251_X_003-mulu-13
+    span:
+    - body
+    - 8851
+    - 8851
+  label: 第四十六則日裏看山
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0251_X_003-mulu-14
+    span:
+    - body
+    - 9354
+    - 9354
+  label: 第四十七則龍宿鳳巢
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0251_X_003-mulu-15
+    span:
+    - body
+    - 10231
+    - 10231
+  label: 第四十八則巴陵鷄鴨
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0251_X_003-mulu-16
+    span:
+    - body
+    - 11073
+    - 11073
+  label: 第四十九則投子凡聖
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0251_X_003-mulu-17
+    span:
+    - body
+    - 11624
+    - 11624
+  label: 第五十則問趙州道
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0251_X_003-mulu-18
+    span:
+    - body
+    - 12146
+    - 12146
+  label: 第五十一則仰山山河
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0251_X_004-juan-start
+    span:
+    - body
+    - 0
+    - 11626
+  label: 林泉老人評唱投子青和尚頌古空谷集卷四
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0251_X_004-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 第五十二則首山菩提
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0251_X_004-mulu-2
+    span:
+    - body
+    - 559
+    - 559
+  label: 第五十三則巖頭片帆
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0251_X_004-mulu-3
+    span:
+    - body
+    - 1187
+    - 1187
+  label: 第五十四則風穴麈鹿
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0251_X_004-mulu-4
+    span:
+    - body
+    - 1800
+    - 1800
+  label: 第五十五則投子三身
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0251_X_004-mulu-5
+    span:
+    - body
+    - 2289
+    - 2289
+  label: 第五十六則曹溪意旨
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0251_X_004-mulu-6
+    span:
+    - body
+    - 3120
+    - 3120
+  label: 第五十七則雪峰長蕖
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0251_X_004-mulu-7
+    span:
+    - body
+    - 3715
+    - 3715
+  label: 第五十八則廣教冀州
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0251_X_004-mulu-8
+    span:
+    - body
+    - 4386
+    - 4386
+  label: 第五十九則風穴皮裘
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0251_X_004-mulu-9
+    span:
+    - body
+    - 5025
+    - 5025
+  label: 第六十則僧問首山
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0251_X_004-mulu-10
+    span:
+    - body
+    - 5594
+    - 5594
+  label: 第六十一則首山此經
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0251_X_004-mulu-11
+    span:
+    - body
+    - 6248
+    - 6248
+  label: 第六十二則趙橫高坡
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0251_X_004-mulu-12
+    span:
+    - body
+    - 6808
+    - 6808
+  label: 第六十三則九峰龜毛
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0251_X_004-mulu-13
+    span:
+    - body
+    - 7380
+    - 7380
+  label: 第六十四則臨濟吹毛
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0251_X_004-mulu-14
+    span:
+    - body
+    - 7941
+    - 7941
+  label: 第六十五則大隨證龜
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0251_X_004-mulu-15
+    span:
+    - body
+    - 8418
+    - 8418
+  label: 第六十六則瑞巖不出
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0251_X_004-mulu-16
+    span:
+    - body
+    - 9162
+    - 9162
+  label: 第六十七則文殊成勞
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0251_X_004-mulu-17
+    span:
+    - body
+    - 9786
+    - 9786
+  label: 第六十八則上藍市󱈎
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0251_X_004-mulu-18
+    span:
+    - body
+    - 10750
+    - 10750
+  label: 第六十九則洛浦藏教
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6q0251_X_005-juan-start
+    span:
+    - body
+    - 0
+    - 12028
+  label: 林泉老人評唱投子青和尚頌古空谷集卷五
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6q0251_X_005-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 第七十則芭蕉法身
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6q0251_X_005-mulu-2
+    span:
+    - body
+    - 731
+    - 731
+  label: 第七十一則芭蕉好惡
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6q0251_X_005-mulu-3
+    span:
+    - body
+    - 1307
+    - 1307
+  label: 第七十二則天彭當戶
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6q0251_X_005-mulu-4
+    span:
+    - body
+    - 1764
+    - 1764
+  label: 第七十三則禾山打皷
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6q0251_X_005-mulu-5
+    span:
+    - body
+    - 2586
+    - 2586
+  label: 第七十四則黃連聲前
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6q0251_X_005-mulu-6
+    span:
+    - body
+    - 3005
+    - 3005
+  label: 第七十五則資福圓相
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6q0251_X_005-mulu-7
+    span:
+    - body
+    - 3452
+    - 3452
+  label: 第七十六則崇福寬廓
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6q0251_X_005-mulu-8
+    span:
+    - body
+    - 3959
+    - 3959
+  label: 第七十七則梁山道場
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6q0251_X_005-mulu-9
+    span:
+    - body
+    - 4907
+    - 4907
+  label: 第七十八則百丈奇特
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6q0251_X_005-mulu-10
+    span:
+    - body
+    - 5367
+    - 5367
+  label: 第七十九則歷村煎茶
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6q0251_X_005-mulu-11
+    span:
+    - body
+    - 5941
+    - 5941
+  label: 第八十則文殊九曲
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6q0251_X_005-mulu-12
+    span:
+    - body
+    - 6552
+    - 6552
+  label: 第八十一則雪峰典座
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6q0251_X_005-mulu-13
+    span:
+    - body
+    - 7381
+    - 7381
+  label: 第八十二則德山上堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6q0251_X_005-mulu-14
+    span:
+    - body
+    - 8645
+    - 8645
+  label: 第八十三則興化軍旗
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6q0251_X_005-mulu-15
+    span:
+    - body
+    - 9432
+    - 9432
+  label: 第八十四則長慶不疑
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6q0251_X_005-mulu-16
+    span:
+    - body
+    - 10555
+    - 10555
+  label: 第八十五則洞山莖茆
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6q0251_X_005-mulu-17
+    span:
+    - body
+    - 11317
+    - 11317
+  label: 第八十六則國師侍者
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6q0251_X_006-juan-start
+    span:
+    - body
+    - 0
+    - 11209
+  label: 林泉老人評唱投子青和尚頌古空谷集卷六
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6q0251_X_006-mulu-1
+    span:
+    - body
+    - 5
+    - 5
+  label: 第八十七則幽棲上堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6q0251_X_006-mulu-2
+    span:
+    - body
+    - 733
+    - 733
+  label: 第八十八則答麻三斤
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6q0251_X_006-mulu-3
+    span:
+    - body
+    - 1536
+    - 1536
+  label: 第八十九則北斗藏身
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6q0251_X_006-mulu-4
+    span:
+    - body
+    - 2411
+    - 2411
+  label: 第九十則五鳳樓前
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6q0251_X_006-mulu-5
+    span:
+    - body
+    - 3375
+    - 3375
+  label: 第九十一則仰山插鍬
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6q0251_X_006-mulu-6
+    span:
+    - body
+    - 4380
+    - 4380
+  label: 第九十二則法眼慧超
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6q0251_X_006-mulu-7
+    span:
+    - body
+    - 5267
+    - 5267
+  label: 第九十三則趙州勘婆
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6q0251_X_006-mulu-8
+    span:
+    - body
+    - 5990
+    - 5990
+  label: 第九十四則多子塔前
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6q0251_X_006-mulu-9
+    span:
+    - body
+    - 6978
+    - 6978
+  label: 第九十五則大陽玄旨
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6q0251_X_006-mulu-10
+    span:
+    - body
+    - 7745
+    - 7745
+  label: 第九十六則德山上堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6q0251_X_006-mulu-11
+    span:
+    - body
+    - 8503
+    - 8503
+  label: 第九十七則投子月圓
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6q0251_X_006-mulu-12
+    span:
+    - body
+    - 9156
+    - 9156
+  label: 第九十八則芭蕉拄杖
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6q0251_X_006-mulu-13
+    span:
+    - body
+    - 9735
+    - 9735
+  label: 第九十九則浮山繡毬
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6q0251_X_006-mulu-14
+    span:
+    - body
+    - 10392
+    - 10392
+  label: 第百則浮山骨堆
+  type: mulu
+  level: 1
+hash: sha256:2a749d146420a84a45f0028e2f20431fb1806a8c6cdcbb6643466ffe28e2e60c
