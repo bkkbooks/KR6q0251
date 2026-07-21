@@ -21,7 +21,7 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6q0251_000.yaml, hash: 'sha256:2da761ccf209f2e0111074991cfa8ad5daa81d97551208021937f28a979a51b9'}
+  - {seq: 0, filename: KR6q0251_000.yaml, hash: 'sha256:7d49a8f2d02fbeea5eee1e3b54db7e6d89916abd9f6e2979767a20a52d0c01c7'}
   - {seq: 1, filename: KR6q0251_001.yaml, hash: 'sha256:83b980242defa56a53e49bef6def234772f091d67331f08dfe2284f62bc4723f'}
   - {seq: 2, filename: KR6q0251_002.yaml, hash: 'sha256:0abb51dda03f48c0ffaf6a1b71fbcffa9d778f082606aba27fae922775ca209d'}
   - {seq: 3, filename: KR6q0251_003.yaml, hash: 'sha256:8863ef2f1171c04a3c5673e4e97e30b0db3a2e1bfb624a0534eedb87c17c5399'}
@@ -29,7 +29,7 @@ assets:
   - {seq: 5, filename: KR6q0251_005.yaml, hash: 'sha256:5c680d50d9d6f90b018ee0dd9dc5831d4a3c2b7dddb7cb6f1271dbff0dd315b5'}
   - {seq: 6, filename: KR6q0251_006.yaml, hash: 'sha256:a25b2d880375dc2097c585b4110d18d8dca0fc268179dd189e4d3044a7975501'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0251_000.markers.yaml, hash: 'sha256:86314024cfbebe11227076524039bc2d663bd019943d03b62c38d0671373f30b'}
+  - {seq: 0, role: markers, filename: assets/KR6q0251_000.markers.yaml, hash: 'sha256:11e8b8c7c5d0e3022bf56756de61ec87e5af7301f4e1171cb26a1c41ddd83fe7'}
   - {seq: 1, role: markers, filename: assets/KR6q0251_001.markers.yaml, hash: 'sha256:3ff3d657c5f8700c9767a784bd7fbaa25d5c3aae80d7633e292bfbc8a62074ed'}
   - {seq: 2, role: markers, filename: assets/KR6q0251_002.markers.yaml, hash: 'sha256:6badff749e1ee553994cf5275879130f20efd86fa8fe63a2468046a3ce40ff5c'}
   - {seq: 3, role: markers, filename: assets/KR6q0251_003.markers.yaml, hash: 'sha256:c77f7f7827a4d6381b884ab2626fce469725b667489a31a48bb55180bf709d17'}
@@ -41,7 +41,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0251_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1303-A 林泉老人評唱投子丹霞頌古總序
@@ -51,7 +51,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0251_X_000-mulu-2
     span:
-    - front
+    - body
     - 174
     - 174
   label: 空谷集目錄
@@ -1119,7 +1119,7 @@ table_of_contents:
   label: 第百則浮山骨堆
   type: mulu
   level: 1
-hash: sha256:a602eb44aa793811fe4e0f3708265212919d39b8e9c2affc1e9d75049868136e
+hash: sha256:7ffb62eaa3699bbb9cad5f08fa42e2dd51f46e3b49f11c2cb0e49901e88eee36
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
